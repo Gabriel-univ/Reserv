@@ -46,3 +46,8 @@ produzidos pelas ferramentas de IA.
 Os resultados produzidos pela IA são analisados e validados
 pela equipa antes da sua integração no projeto.
 
+## Ferramentas de Inteligência Artificial
+
+- ChatGPT Astra 6 - programação e verificação
+- Olamma Qwen 3.8-27B - programação e verificação
+
