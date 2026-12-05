@@ -1,4 +1,4 @@
-##Sistema integrado de Gestão e Reserva de Salas de Aulas (SIGRSA)
+# Sistema integrado de Gestão e Reserva de Salas de Aulas (SIGRSA)
 
 
 ## Sobre o projeto
