@@ -1,0 +1,39 @@
+
+@startuml
+
+left to right direction
+
+actor Aluno
+actor Professor
+actor "Funcionário" as Funcionario
+actor Administrador
+
+rectangle SIGRSA {
+
+    (Autenticar)
+    (Consultar salas)
+    (Reservar sala)
+    (Cancelar reserva)
+    (Bloquear sala)
+
+}
+
+Aluno -- (Autenticar)
+Aluno -- (Consultar salas)
+Aluno -- (Reservar sala)
+Aluno -- (Cancelar reserva)
+
+Professor -- (Autenticar)
+Professor -- (Consultar salas)
+Professor -- (Reservar sala)
+Professor -- (Cancelar reserva)
+
+Funcionario -- (Autenticar)
+Funcionario -- (Consultar salas)
+Funcionario -- (Bloquear sala)
+
+Administrador -- (Autenticar)
+Administrador -- (Consultar salas)
+Administrador -- (Cancelar reserva)
+
+@enduml
